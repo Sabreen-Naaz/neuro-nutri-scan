@@ -1,0 +1,113 @@
+<!-- =========================
+input.html
+========================= -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Input</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="card input-container">
+
+    <h1>🩺 Enter Your Symptoms</h1>
+
+    <p class="subtitle">
+        Select symptoms or upload your medical report.
+    </p>
+
+    <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+        <textarea
+            name="symptoms"
+            placeholder="Type additional symptoms..."
+        ></textarea>
+
+        <h2 class="section-title">
+            Select Symptoms
+        </h2>
+
+        <div class="checkbox-grid">
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="fatigue">
+                <span>😴 Fatigue / Weakness</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="hair loss">
+                <span>💇 Hair Loss</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="dizziness">
+                <span>🌀 Dizziness</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="stress">
+                <span>🔥 Stress</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="sleep problem">
+                <span>🌙 Sleep Problems</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="bone pain">
+                <span>🦴 Bone Pain</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="cramps">
+                <span>💪 Muscle Cramps</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="poor concentration">
+                <span>🧠 Poor Concentration</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="dehydration">
+                <span>💧 Dehydration</span>
+            </label>
+
+            <label class="check-card">
+                <input type="checkbox" name="symptom_box" value="pale skin">
+                <span>😶 Pale Skin</span>
+            </label>
+
+        </div>
+
+        <div class="upload-box">
+
+            <h3>📄 Upload Medical Report</h3>
+
+            <p>
+                Upload PDF blood report for AI-based scanning
+            </p>
+
+            <input
+                type="file"
+                name="file"
+                accept=".pdf"
+                class="file-input"
+            >
+
+        </div>
+
+        <button type="submit" class="btn analyze-btn">
+            Analyze Health
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

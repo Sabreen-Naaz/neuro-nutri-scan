@@ -1,0 +1,93 @@
+<!-- =========================
+result.html
+========================= -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Health Report</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="report-container">
+
+    <h1>📊 NeuroNutri Health Report</h1>
+
+    <h2 class="score">
+        Health Score: {{ result.score }}/100
+    </h2>
+
+    <h3 class="status">
+        Status: {{ result.status }}
+    </h3>
+
+    <div class="split">
+
+        <!-- LEFT SECTION -->
+        <div class="box left">
+
+            <h2>⚠️ Deficiencies Detected</h2>
+
+            <h3>💊 Vitamins</h3>
+
+            <ul>
+                {% for i in result.vitamins %}
+                <li>{{ i }}</li>
+                {% endfor %}
+            </ul>
+
+            <h3>🍗 Proteins</h3>
+
+            <ul>
+                {% for i in result.proteins %}
+                <li>{{ i }}</li>
+                {% endfor %}
+            </ul>
+
+            <h3>🧂 Minerals</h3>
+
+            <ul>
+                {% for i in result.minerals %}
+                <li>{{ i }}</li>
+                {% endfor %}
+            </ul>
+
+            <h3>🧠 Conditions</h3>
+
+            <ul>
+                {% for i in result.conditions %}
+                <li>{{ i }}</li>
+                {% endfor %}
+            </ul>
+
+        </div>
+
+        <!-- RIGHT SECTION -->
+        <div class="box right">
+
+            <h2>🛡 Precautions & Suggestions</h2>
+
+            <ul>
+                {% for i in result.precautions %}
+                <li>{{ i }}</li>
+                {% endfor %}
+            </ul>
+
+            <div class="note">
+                ⚡ AI-generated educational health report.
+            </div>
+
+        </div>
+
+    </div>
+
+    <a href="/" class="btn">
+        Back Home
+    </a>
+
+</div>
+
+</body>
+</html>
